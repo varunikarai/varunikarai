@@ -48,7 +48,7 @@ _Updated automatically on 2026-12-31 (IST) from public GitHub activity._
 - 2026-10-27 · [sbi-dev/sbi #2085](https://github.com/sbi-dev/sbi/pull/2085): fix: bin TARP coverage values over [0, 1]
 - 2026-10-27 · [open-edge-platform/anomalib #3853](https://github.com/open-edge-platform/anomalib/pull/3853): fix(model): keep PatchCore's batch size dynamic when exporting
 
-**Last 30 days:** 2 commits · 0 pull requests · 0 issues · 0 reviews, in [open-edge-platform/anomalib](https://github.com/open-edge-platform/anomalib).
+**Last 30 days:** 1 commit · 0 pull requests · 0 issues · 0 reviews, in [open-edge-platform/anomalib](https://github.com/open-edge-platform/anomalib).
 
 <!-- ACTIVITY:END -->
 
